@@ -1,0 +1,9 @@
+name: BiggerMarker
+description: Makes Markers Bigger
+version: 0.1.0
+# requires: wfke
+ui:
+  requires:
+  - wfke
+  javascript:
+  - BiggerMarker.js
